@@ -771,8 +771,8 @@
   },
   {
     "slug": "dhl-customs-scam",
-    "title": "DHL Customs Fee Scam: Email & Text Red Flags",
-    "meta_description": "Got an email or text from 'DHL' demanding a customs fee to release your package? It's a phishing scam — here's how to spot and avoid it.",
+    "title": "DHL Customs Fee Email or Text: Is It a Scam? How to Tell",
+    "meta_description": "Almost always, yes. DHL doesn't email or text a link asking for a small customs fee to release your parcel. Here's how to check if a package is really held — and what to do if you paid.",
     "h1": "Is the DHL customs fee message a scam?",
     "short_answer": "Yes, in nearly all cases. Real DHL collects customs and duties through formal channels — typically at delivery, in person, or via a properly invoiced bill of lading. An unsolicited email or text asking for a small payment to 'release customs hold' is a phishing scam.",
     "category": "Delivery & shipping",
@@ -803,14 +803,22 @@
       {
         "q": "Are any DHL fee emails real?",
         "a": "Real DHL fee notices typically come from your customs broker, are tied to a known shipment, and never use shortened or unfamiliar domains."
+      },
+      {
+        "q": "How do I check if DHL is really holding my package?",
+        "a": "Type dhl.com into your browser yourself and enter the tracking number from the sender's own confirmation — not one from the message. If duties are genuinely owed, it will show there."
+      },
+      {
+        "q": "I paid the DHL customs fee. What now?",
+        "a": "Call your bank or card issuer right away to dispute the charge and freeze or replace the card. The small fee is often a test — scammers use the card details for bigger charges later."
       }
     ],
     "related": ["usps-delivery-text-scam", "fedex-delivery-scam-text", "ups-delivery-text-scam"]
   },
   {
     "slug": "amazon-account-suspended-scam",
-    "title": "'Your Amazon Account Has Been Suspended' Email Scam",
-    "meta_description": "Got an Amazon email saying your account is locked or suspended? It's a phishing trap. Here's how to spot it and what to do.",
+    "title": "Amazon Account Suspended Email Scam: How to Tell If It's Real",
+    "meta_description": "Got an email saying your Amazon account is suspended or locked? It's almost always phishing. Here's how to check in seconds — and what to do if you clicked.",
     "h1": "Is the 'Amazon account suspended' email a scam?",
     "short_answer": "Yes. Amazon does not lock or suspend customer accounts via email and ask you to re-verify by tapping a link. These emails are phishing — designed to capture your Amazon login, which gives scammers access to your saved cards, order history, and address book.",
     "category": "E-commerce",
@@ -841,6 +849,14 @@
       {
         "q": "How does real Amazon notify of account issues?",
         "a": "In-app and on-site notifications. They never link out to non-amazon.com domains for verification."
+      },
+      {
+        "q": "Is the 'Amazon account suspended' email ever real?",
+        "a": "Almost never in the form scammers use. If Amazon has a real problem with your account, you'll see it when you open the Amazon app or log in at amazon.com yourself. If nothing is there, the email is fake."
+      },
+      {
+        "q": "I clicked the link and entered my details. What now?",
+        "a": "Change your Amazon password at amazon.com right away, turn on two-step verification, and check your saved cards and recent orders. If you entered card details, call your bank to cancel the card."
       }
     ],
     "related": ["amazon-refund-scam", "apple-id-locked-scam", "paypal-payment-pending-scam"]
@@ -1206,8 +1222,8 @@
   },
   {
     "slug": "apple-iphone-virus-popup-scam",
-    "title": "iPhone Virus Popup Scam: 'Your iPhone Has Been Compromised'",
-    "meta_description": "Saw a scary pop-up on Safari saying your iPhone has a virus? Don't panic. Here's why iPhones don't get viruses and what to do.",
+    "title": "Is the 'Your iPhone Has Been Compromised' Virus Warning Real?",
+    "meta_description": "No - it's a fake popup, not a real Apple warning. Your iPhone is fine. Here's how to close it safely and what to do if you tapped anything.",
     "h1": "Is the iPhone virus warning pop-up a scam?",
     "short_answer": "Yes, always. iPhones effectively cannot get viruses through normal use, and Apple does not display warning pop-ups about viruses in Safari. Any pop-up claiming your iPhone is infected, locked, or compromised is a JavaScript trick on a malicious webpage — designed to scare you into installing a fake 'cleaner' app or calling a fake support number.",
     "category": "Tech support",
