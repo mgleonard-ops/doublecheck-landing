@@ -771,8 +771,8 @@
   },
   {
     "slug": "dhl-customs-scam",
-    "title": "DHL Customs Fee Scam: Email & Text Red Flags",
-    "meta_description": "Got an email or text from 'DHL' demanding a customs fee to release your package? It's a phishing scam — here's how to spot and avoid it.",
+    "title": "Is the DHL Customs Fee Text or Email a Scam? How to Tell",
+    "meta_description": "Yes — a text or email asking you to pay a small DHL customs fee to release your package is almost always phishing. The red flags, and what to do if you already paid.",
     "h1": "Is the DHL customs fee message a scam?",
     "short_answer": "Yes, in nearly all cases. Real DHL collects customs and duties through formal channels — typically at delivery, in person, or via a properly invoiced bill of lading. An unsolicited email or text asking for a small payment to 'release customs hold' is a phishing scam.",
     "category": "Delivery & shipping",
@@ -803,14 +803,18 @@
       {
         "q": "Are any DHL fee emails real?",
         "a": "Real DHL fee notices typically come from your customs broker, are tied to a known shipment, and never use shortened or unfamiliar domains."
+      },
+      {
+        "q": "I already paid the DHL customs fee. What should I do?",
+        "a": "Call your bank or card issuer right away to dispute the charge and freeze or replace the card. If you entered a password on the fake page, change it anywhere you reuse it. Then watch your statements — scammers often test a stolen card with small charges first."
       }
     ],
     "related": ["usps-delivery-text-scam", "fedex-delivery-scam-text", "ups-delivery-text-scam"]
   },
   {
     "slug": "amazon-account-suspended-scam",
-    "title": "'Your Amazon Account Has Been Suspended' Email Scam",
-    "meta_description": "Got an Amazon email saying your account is locked or suspended? It's a phishing trap. Here's how to spot it and what to do.",
+    "title": "Amazon Account Suspended Email Scam: Is It Real? How to Tell",
+    "meta_description": "Got an 'Amazon account suspended' email? It's a phishing scam — Amazon never asks you to re-verify through an email link. Here's how to spot it and what to do.",
     "h1": "Is the 'Amazon account suspended' email a scam?",
     "short_answer": "Yes. Amazon does not lock or suspend customer accounts via email and ask you to re-verify by tapping a link. These emails are phishing — designed to capture your Amazon login, which gives scammers access to your saved cards, order history, and address book.",
     "category": "E-commerce",
@@ -838,6 +842,10 @@
     ],
     "why_scammers_use": "Amazon credentials are extremely valuable on the dark web — they typically include saved payment methods, shipping addresses, and order history. Stolen accounts are used for fraudulent purchases shipped to drop addresses.",
     "faq": [
+      {
+        "q": "Is the 'Amazon account suspended' email real?",
+        "a": "Almost never. If Amazon really restricts your account, you'll see it when you log in through the Amazon app or by typing amazon.com yourself. An email that says your account is suspended and pushes you to a link to 'verify' is a phishing scam."
+      },
       {
         "q": "How does real Amazon notify of account issues?",
         "a": "In-app and on-site notifications. They never link out to non-amazon.com domains for verification."
