@@ -54,8 +54,8 @@
   },
   {
     "slug": "fedex-delivery-scam-text",
-    "title": "FedEx Delivery Text Scam: How to Spot It Instantly",
-    "meta_description": "FedEx delivery texts about address issues, customs fees, or held packages are usually scams. Learn the exact red flags and what to do.",
+    "title": "Is the FedEx Delivery Text a Scam? How to Spot It (2026)",
+    "meta_description": "Got a FedEx text about a held package, customs fee, or address problem? It's almost always a scam. See real examples and what to do next.",
     "h1": "Is the FedEx delivery text a scam?",
     "short_answer": "Yes — almost every unsolicited 'FedEx' text asking you to pay a fee, confirm your address, or tap a link is a phishing scam. Real FedEx alerts only come if you signed up for Delivery Manager, and they never ask for payment or personal info by SMS.",
     "category": "Delivery & shipping",
@@ -809,8 +809,8 @@
   },
   {
     "slug": "amazon-account-suspended-scam",
-    "title": "'Your Amazon Account Has Been Suspended' Email Scam",
-    "meta_description": "Got an Amazon email saying your account is locked or suspended? It's a phishing trap. Here's how to spot it and what to do.",
+    "title": "Is the 'Amazon Account Suspended' Email a Scam? (2026)",
+    "meta_description": "Got an email saying your Amazon account is suspended or on hold? It's almost always phishing. Here's how to check safely and what to do if you clicked.",
     "h1": "Is the 'Amazon account suspended' email a scam?",
     "short_answer": "Yes. Amazon does not lock or suspend customer accounts via email and ask you to re-verify by tapping a link. These emails are phishing — designed to capture your Amazon login, which gives scammers access to your saved cards, order history, and address book.",
     "category": "E-commerce",
@@ -841,6 +841,10 @@
       {
         "q": "How does real Amazon notify of account issues?",
         "a": "In-app and on-site notifications. They never link out to non-amazon.com domains for verification."
+      },
+      {
+        "q": "How can I tell if my Amazon account is really suspended?",
+        "a": "Open the Amazon app or type amazon.com yourself and sign in. If there's a real hold, you'll see it in 'Your Account' or your Message Center. If everything looks normal there, the email was a scam."
       }
     ],
     "related": ["amazon-refund-scam", "apple-id-locked-scam", "paypal-payment-pending-scam"]
@@ -1206,8 +1210,8 @@
   },
   {
     "slug": "apple-iphone-virus-popup-scam",
-    "title": "iPhone Virus Popup Scam: 'Your iPhone Has Been Compromised'",
-    "meta_description": "Saw a scary pop-up on Safari saying your iPhone has a virus? Don't panic. Here's why iPhones don't get viruses and what to do.",
+    "title": "Is the 'Your iPhone Has Been Compromised' Virus Warning Real?",
+    "meta_description": "No - it's a fake popup, not a real Apple warning. Your iPhone is fine. Here's how to close it safely and what to do if you tapped anything.",
     "h1": "Is the iPhone virus warning pop-up a scam?",
     "short_answer": "Yes, always. iPhones effectively cannot get viruses through normal use, and Apple does not display warning pop-ups about viruses in Safari. Any pop-up claiming your iPhone is infected, locked, or compromised is a JavaScript trick on a malicious webpage — designed to scare you into installing a fake 'cleaner' app or calling a fake support number.",
     "category": "Tech support",
