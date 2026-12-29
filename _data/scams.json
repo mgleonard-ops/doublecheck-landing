@@ -54,13 +54,13 @@
   },
   {
     "slug": "fedex-delivery-scam-text",
-    "title": "FedEx Delivery Text Scam: How to Spot It Instantly",
-    "meta_description": "FedEx delivery texts about address issues, customs fees, or held packages are usually scams. Learn the exact red flags and what to do.",
+    "title": "FedEx Text Scam: What Is fedexdrt.com? How to Spot It",
+    "meta_description": "A FedEx text sent you to fedexdrt.com or a similar site? That's not fedex.com. Delivery texts about fees or held packages are usually scams — here's what to do.",
     "h1": "Is the FedEx delivery text a scam?",
     "short_answer": "Yes — almost every unsolicited 'FedEx' text asking you to pay a fee, confirm your address, or tap a link is a phishing scam. Real FedEx alerts only come if you signed up for Delivery Manager, and they never ask for payment or personal info by SMS.",
     "category": "Delivery & shipping",
     "red_flags": [
-      "Link doesn't go to fedex.com — common fakes use fedex-redelivery, fedex-trk, fedex.shipping-status, etc.",
+      "Link doesn't go to fedex.com — common fakes use fedex-redelivery, fedex-trk, fedex.shipping-status, fedexdrt, fedexlrt, etc.",
       "Demands a small customs or redelivery fee, usually under $5",
       "Sent from a regular phone number or unknown short code",
       "Comes when you aren't expecting any international package",
@@ -96,6 +96,10 @@
       {
         "q": "The text knows my name. Is it still a scam?",
         "a": "Yes. Names are widely available from data leaks. A personalized text is not proof of legitimacy — many large scam operations now buy lists with name + phone pairs."
+      },
+      {
+        "q": "What is fedexdrt.com (or fedexlrt.com, fedexdrk.com)?",
+        "a": "Not FedEx's website. FedEx tracking lives on fedex.com — a domain that just starts with 'fedex' plus a few extra letters is a lookalike. If a text sent you there to pay a fee or confirm your address, treat it as phishing: don't enter anything, and check your package by typing fedex.com yourself."
       }
     ],
     "related": ["usps-delivery-text-scam", "amazon-refund-scam"]
@@ -809,8 +813,8 @@
   },
   {
     "slug": "amazon-account-suspended-scam",
-    "title": "'Your Amazon Account Has Been Suspended' Email Scam",
-    "meta_description": "Got an Amazon email saying your account is locked or suspended? It's a phishing trap. Here's how to spot it and what to do.",
+    "title": "Amazon Account Suspended Email: Scam or Real?",
+    "meta_description": "Got an email saying your Amazon account is suspended? It's a scam — Amazon never asks you to verify through an email link. How to check safely and what to do if you clicked.",
     "h1": "Is the 'Amazon account suspended' email a scam?",
     "short_answer": "Yes. Amazon does not lock or suspend customer accounts via email and ask you to re-verify by tapping a link. These emails are phishing — designed to capture your Amazon login, which gives scammers access to your saved cards, order history, and address book.",
     "category": "E-commerce",
@@ -841,6 +845,10 @@
       {
         "q": "How does real Amazon notify of account issues?",
         "a": "In-app and on-site notifications. They never link out to non-amazon.com domains for verification."
+      },
+      {
+        "q": "Is my Amazon account actually suspended?",
+        "a": "Check for yourself: open the Amazon app or type amazon.com and sign in. If you can log in and see no alert under 'Your Account,' the email was fake. Never use the email's link to check."
       }
     ],
     "related": ["amazon-refund-scam", "apple-id-locked-scam", "paypal-payment-pending-scam"]
@@ -1206,8 +1214,8 @@
   },
   {
     "slug": "apple-iphone-virus-popup-scam",
-    "title": "iPhone Virus Popup Scam: 'Your iPhone Has Been Compromised'",
-    "meta_description": "Saw a scary pop-up on Safari saying your iPhone has a virus? Don't panic. Here's why iPhones don't get viruses and what to do.",
+    "title": "Is the 'Your iPhone Has Been Compromised' Virus Warning Real?",
+    "meta_description": "No - it's a fake popup, not a real Apple warning. Your iPhone is fine. Here's how to close it safely and what to do if you tapped anything.",
     "h1": "Is the iPhone virus warning pop-up a scam?",
     "short_answer": "Yes, always. iPhones effectively cannot get viruses through normal use, and Apple does not display warning pop-ups about viruses in Safari. Any pop-up claiming your iPhone is infected, locked, or compromised is a JavaScript trick on a malicious webpage — designed to scare you into installing a fake 'cleaner' app or calling a fake support number.",
     "category": "Tech support",
