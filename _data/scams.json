@@ -154,7 +154,7 @@
         "a": "No. Scammers buy data from leaks. Knowing your name doesn't make a caller legitimate."
       }
     ],
-    "related": ["apple-id-locked-scam", "geek-squad-scam", "paypal-scam-email"]
+    "related": ["apple-id-locked-scam", "geek-squad-scam", "paypal-payment-pending-scam"]
   },
   {
     "slug": "irs-scam-text",
@@ -391,9 +391,9 @@
   {
     "slug": "apple-id-locked-scam",
     "title": "'Your Apple ID Has Been Locked' Scam: How to Spot It",
-    "meta_description": "Got a text, email, or call saying your Apple ID is locked or suspended? It's a phishing scam. Learn how to identify and report it.",
+    "meta_description": "Got a text, email, or call saying your Apple ID is locked? Don't use its link. How to check your account safely, and why an Apple Account really gets locked.",
     "h1": "Is the 'Apple ID locked' message a scam?",
-    "short_answer": "Yes. Apple does not send unsolicited texts or emails saying your Apple ID is locked, suspended, or compromised. The real Apple manages account issues inside your device's Settings or via appleid.apple.com. The 'locked Apple ID' message is one of the highest-volume phishing attacks in the world.",
+    "short_answer": "Almost always, if it's a text, email, or call with a link or phone number. Apple Accounts can really be locked, but you'd see that when you try to sign in, and you fix it with Apple directly. Don't use the message's link. Check in Settings on your device, or type account.apple.com yourself.",
     "category": "Tech support",
     "red_flags": [
       "Link goes to a domain that isn't apple.com (apple-support-id.com, appleid-verify.net, etc.)",
@@ -426,12 +426,16 @@
     "why_scammers_use": "Almost everyone has an Apple ID, which makes this scam plausible to ~70% of recipients. A stolen Apple ID gives access to iCloud photos, contacts, payment methods, and Find My — extremely valuable to criminals.",
     "faq": [
       {
-        "q": "What does a real Apple security alert look like?",
-        "a": "It appears as a notification on your Apple device itself, not as a text or email. Real alerts let you 'Review' from inside Settings."
+        "q": "How do I know if my Apple Account is really locked?",
+        "a": "Try to sign in from Settings on your device or at account.apple.com. If it's really locked, you'll see a message there, such as 'This Apple Account has been locked for security reasons.' If you can sign in normally, the message you got was almost certainly fake."
       },
       {
         "q": "I tapped the link but didn't enter anything. Am I safe?",
         "a": "Probably yes. Just tapping a link doesn't compromise your account. Don't return to the link, and don't tap it again."
+      },
+      {
+        "q": "My Apple ID keeps getting locked. Is someone trying to get in?",
+        "a": "Possibly. Apple says an account can lock when you or someone else enters the password or other account details wrong too many times. Reset your password from Settings or at iforgot.apple.com, turn on two-factor authentication, and remove any devices you don't recognize. Never do this through a link someone sent you."
       }
     ],
     "related": ["geek-squad-scam", "amazon-refund-scam", "microsoft-tech-support-scam"]
@@ -490,7 +494,7 @@
   {
     "slug": "chase-fraud-alert-text-scam",
     "title": "Chase Fraud Alert Text Scam: How to Tell Real from Fake",
-    "meta_description": "Got a text from 'Chase' about a charge or fraud alert? Some are real, most are scams. Here's exactly how to tell.",
+    "meta_description": "Got a text from 'Chase' about a charge? Chase lists 28107, 36640, and 72166 as its fraud alert numbers. Here's how to tell a real alert from a fake.",
     "h1": "Is the Chase fraud alert text a scam?",
     "short_answer": "Often, yes. Real Chase fraud alerts ask you to reply YES or NO — they never include a link, never ask you to call a number in the message, and never ask for your full account number, password, or PIN. If the text has any of those, it's a phishing scam.",
     "category": "Banking",
@@ -498,7 +502,7 @@
       "Includes a link to tap (real Chase alerts use SMS short codes and no links)",
       "Asks you to call a phone number that isn't on the back of your Chase card",
       "Asks for your full account number, password, PIN, or 2FA code",
-      "Sender is a regular 10-digit number (real Chase uses short codes like 24273 or 96632)",
+      "Sender is a regular 10-digit number (Chase lists 28107, 36640, and 72166 as its fraud and account security codes)",
       "Threatens immediate account closure"
     ],
     "examples": [
@@ -526,14 +530,18 @@
     "faq": [
       {
         "q": "How does a real Chase fraud alert look?",
-        "a": "A short code (5-digit sender), a question about a specific charge, and asks you to reply YES, NO, or HELP. No links, no phone numbers in the message itself."
+        "a": "It comes from a short code — Chase lists 28107, 36640, and 72166 for fraud and account security — and asks about a specific charge, with a reply such as YES or NO. If a text includes a link or a number to call, don't use them. Call the number on the back of your card."
       },
       {
         "q": "I replied to a fake one. Am I in trouble?",
         "a": "Replying just confirms your number is active — it's not catastrophic. But don't tap any follow-up link, and call Chase directly to be safe."
+      },
+      {
+        "q": "Is 24273 a real Chase number?",
+        "a": "Yes, but Chase's website uses it for app download links, not fraud alerts. The numbers Chase lists for fraud alerts are 28107, 36640, and 72166. Whatever number a text comes from, don't tap links or share codes. Open the Chase app or call the number on the back of your card."
       }
     ],
-    "related": ["wells-fargo-scam-text", "zelle-scam", "amazon-refund-scam"]
+    "related": ["wells-fargo-text-scam", "zelle-scam", "amazon-refund-scam"]
   },
   {
     "slug": "zelle-scam",
@@ -581,7 +589,7 @@
         "a": "Credit cards (full chargeback protection). For person-to-person with someone you know, Zelle is fine — but never with strangers."
       }
     ],
-    "related": ["chase-fraud-alert-text-scam", "paypal-scam-email", "amazon-refund-scam"]
+    "related": ["chase-fraud-alert-text-scam", "paypal-payment-pending-scam", "amazon-refund-scam"]
   },
   {
     "slug": "romance-scam",
@@ -633,7 +641,7 @@
         "a": "Usually no, but always file reports — at ic3.gov, your local police, and the platform where you met. Some funds can be traced. And contact a fraud counselor; the emotional damage is significant."
       }
     ],
-    "related": ["pig-butchering-scam", "crypto-investment-scam", "grandparent-scam"]
+    "related": ["pig-butchering-scam", "crypto-recovery-scam", "grandparent-scam"]
   },
   {
     "slug": "pig-butchering-scam",
@@ -684,7 +692,7 @@
         "a": "Very rarely. Quick reports to ic3.gov give the best chance. Some private firms claim crypto recovery but most are themselves scams — be extremely careful."
       }
     ],
-    "related": ["romance-scam", "crypto-investment-scam", "amazon-refund-scam"]
+    "related": ["romance-scam", "crypto-recovery-scam", "amazon-refund-scam"]
   },
   {
     "slug": "car-warranty-scam-call",
@@ -949,8 +957,8 @@
   },
   {
     "slug": "cashapp-flip-scam",
-    "title": "Cash App 'Money Flip' & Giveaway Scams Explained",
-    "meta_description": "Promises to multiply your Cash App balance? Free cash from #CashAppFriday? Here's how the scams work and why you'll never get the money.",
+    "title": "Are Cash App 'Cash Flips' a Scam? Money Flip Red Flags",
+    "meta_description": "Someone offering to 'flip' $100 into $1,000 on Cash App? Cash flips are always a scam. How they work, the red flags, and what to do if you already sent money.",
     "h1": "Is the Cash App money flip / giveaway a scam?",
     "short_answer": "Yes, every one of them. There is no such thing as 'Cash App money flipping' — no system multiplies your money. There is no shortcut. People who 'flip' $50 into $500 are running a confidence scam. The official #CashAppFriday giveaways exist but never require you to send money first.",
     "category": "E-commerce",
@@ -981,6 +989,10 @@
       {
         "q": "Are any real Cash App giveaways legitimate?",
         "a": "The official #CashAppFriday giveaways are real — but they require zero payment from you. If you have to send money first, it's always a scam."
+      },
+      {
+        "q": "Are 'cash flips' on PayPal, Venmo, or Zelle any different?",
+        "a": "No. It's the same scam with a different app name. No one can multiply money you send them. If you already sent some, report it in the app and to your bank right away. You may not get it back, but acting fast gives you the best chance."
       }
     ],
     "related": ["venmo-stranger-payment-scam", "zelle-scam", "pig-butchering-scam"]
@@ -1262,6 +1274,10 @@
       {
         "q": "Should I install an antivirus app on my iPhone?",
         "a": "No. iOS doesn't need one and most iOS 'antivirus' apps don't actually scan anything — they're marketing wrappers around basic phishing protection that Safari already does."
+      },
+      {
+        "q": "Why does the pop-up say it's 'scanning' my iPhone?",
+        "a": "It isn't scanning anything. A web page can't check your iPhone for viruses. The progress bar and the number of 'infections' are just animation. Close the tab and the 'scan' stops."
       }
     ],
     "related": ["apple-id-locked-scam", "microsoft-tech-support-scam", "geek-squad-scam"]
@@ -1271,7 +1287,7 @@
     "title": "Wells Fargo Fraud Alert Text Scam: Real vs Fake",
     "meta_description": "Got a Wells Fargo text about fraud, a card alert, or a Zelle issue? Some are real, most are scams. Here's exactly how to tell.",
     "h1": "Is the Wells Fargo text a scam?",
-    "short_answer": "Usually yes. Real Wells Fargo fraud alerts come from short codes (e.g., 93557, 51682) and ask only for a YES/NO reply. They never include a clickable link or a callback number embedded in the message. Any text from Wells Fargo with a link or phone number is a phishing scam.",
+    "short_answer": "Usually yes. Real Wells Fargo fraud alerts come from short codes (such as 93557) and ask only for a YES/NO reply. They never include a clickable link or a callback number embedded in the message. Any text from Wells Fargo with a link or phone number is a phishing scam.",
     "category": "Banking",
     "red_flags": [
       "Includes a link to tap",
