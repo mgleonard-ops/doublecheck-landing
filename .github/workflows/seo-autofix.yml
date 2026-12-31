@@ -13,7 +13,7 @@ on:
   workflow_dispatch:
     inputs:
       dry_run:
-        description: "Start from main and show the result without pushing or touching the PR"
+        description: "Test the selected branch and show the result without pushing or touching the PR"
         type: boolean
         default: false
 
@@ -79,6 +79,7 @@ jobs:
             git checkout -B "$BRANCH" origin/main
             : > .seo/pr-body.md
           fi
+          if [ "$DRY_RUN" = "true" ]; then git reset -q --hard "$GITHUB_SHA"; fi
           git diff origin/main -- _data index.html > .seo/already-changed.diff
           echo "pr=$pr" >> "$GITHUB_OUTPUT"
           echo "go=true" >> "$GITHUB_OUTPUT"
