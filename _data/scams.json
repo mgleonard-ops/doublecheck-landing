@@ -54,13 +54,13 @@
   },
   {
     "slug": "fedex-delivery-scam-text",
-    "title": "FedEx Delivery Text Scam: How to Spot It Instantly",
-    "meta_description": "FedEx delivery texts about address issues, customs fees, or held packages are usually scams. Learn the exact red flags and what to do.",
+    "title": "FedEx Text Scam: What Is fedexdrt.com? How to Spot It",
+    "meta_description": "Got a FedEx text linking to fedexdrt.com or a similar site? That's not fedex.com. How to spot a fake delivery text, check a real package, and what to do next.",
     "h1": "Is the FedEx delivery text a scam?",
-    "short_answer": "Yes — almost every unsolicited 'FedEx' text asking you to pay a fee, confirm your address, or tap a link is a phishing scam. Real FedEx alerts only come if you signed up for Delivery Manager, and they never ask for payment or personal info by SMS.",
+    "short_answer": "Almost certainly, if it came out of the blue and asks you to tap a link to pay a fee or confirm your address. FedEx says it does not send unsolicited texts asking for package details, passwords, or personal information. Check any delivery problem by typing fedex.com yourself and entering your tracking number.",
     "category": "Delivery & shipping",
     "red_flags": [
-      "Link doesn't go to fedex.com — common fakes use fedex-redelivery, fedex-trk, fedex.shipping-status, etc.",
+      "Link doesn't go to fedex.com — lookalikes include fedex-redelivery, fedex-trk, fedex.shipping-status, fedexdrt, and fedexlrt",
       "Demands a small customs or redelivery fee, usually under $5",
       "Sent from a regular phone number or unknown short code",
       "Comes when you aren't expecting any international package",
@@ -71,7 +71,7 @@
         "type": "Text message",
         "message": "FedEx: Parcel #8839271 held — customs fee of $3.50 required. Pay now to release: https://fedex-trk.com/customs",
         "verdict": "scam",
-        "reason": "FedEx does not collect customs fees by text. The domain is not fedex.com. Customs fees, when real, are collected at delivery in person or by registered mail."
+        "reason": "The domain is not fedex.com. Some international packages do owe customs fees, but you should only check and pay those on fedex.com itself — never through a link in an unexpected text."
       },
       {
         "type": "Text message",
@@ -91,11 +91,19 @@
     "faq": [
       {
         "q": "Does FedEx collect customs fees by text?",
-        "a": "No. Real customs duties are collected by your carrier at delivery (cash or card to the driver) or by mail after delivery. Never by an unsolicited SMS link."
+        "a": "Don't pay one that way. Some international shipments really do owe duties or taxes, so FedEx advises checking the shipment, invoice, and amount on fedex.com before you pay. Type the address yourself instead of using the link in the text."
       },
       {
         "q": "The text knows my name. Is it still a scam?",
         "a": "Yes. Names are widely available from data leaks. A personalized text is not proof of legitimacy — many large scam operations now buy lists with name + phone pairs."
+      },
+      {
+        "q": "What is fedexdrt.com (or fedexlrt.com, fedexdrk.com)?",
+        "a": "None of these is FedEx's website. FedEx tracking is on fedex.com, and a name that starts with 'fedex' and adds extra letters is a different site. If a text sent you to one to pay a fee or confirm your address, treat it as phishing: don't enter anything, and check your package by typing fedex.com yourself."
+      },
+      {
+        "q": "A text says I need to reschedule my FedEx delivery. Is it real?",
+        "a": "Don't trust the link to tell you. Look up the tracking number from the seller's confirmation on fedex.com. If a delivery really needs rescheduling, it will show there."
       }
     ],
     "related": ["usps-delivery-text-scam", "amazon-refund-scam"]
@@ -771,10 +779,10 @@
   },
   {
     "slug": "dhl-customs-scam",
-    "title": "DHL Customs Fee Scam: Email & Text Red Flags",
-    "meta_description": "Got an email or text from 'DHL' demanding a customs fee to release your package? It's a phishing scam — here's how to spot and avoid it.",
+    "title": "Is the DHL Customs Fee Text or Email a Scam? How to Tell",
+    "meta_description": "Often, yes — but DHL does send real duty notices too. Here's how to check a DHL customs fee safely on dhl.com, the red flags, and what to do if you paid.",
     "h1": "Is the DHL customs fee message a scam?",
-    "short_answer": "Yes, in nearly all cases. Real DHL collects customs and duties through formal channels — typically at delivery, in person, or via a properly invoiced bill of lading. An unsolicited email or text asking for a small payment to 'release customs hold' is a phishing scam.",
+    "short_answer": "Often, yes — especially if you aren't expecting a package from abroad. But DHL does send real duty payment notices by text and email, so don't judge by the message alone. Don't tap the link. Type dhl.com yourself and enter your tracking number: if a fee is really owed, you can confirm it there or with DHL customer service.",
     "category": "Delivery & shipping",
     "red_flags": [
       "Demands a small fee ($2-15) to release a held package",
@@ -788,7 +796,7 @@
         "type": "Email",
         "message": "DHL Express — Customs hold for parcel DH-7748291. Pay €4.50 customs duty within 48 hours to release. Pay here: dhl-customs.eu/release",
         "verdict": "scam",
-        "reason": "DHL collects real duties at delivery, by certified mail, or through a customs broker — never by an emailed link asking for under €15."
+        "reason": "The link goes to dhl-customs.eu, not dhl.com, and the 48-hour deadline is there to rush you. Real DHL duty notices do exist, so check the tracking number on dhl.com instead of using the link."
       }
     ],
     "what_to_do": [
@@ -802,17 +810,21 @@
     "faq": [
       {
         "q": "Are any DHL fee emails real?",
-        "a": "Real DHL fee notices typically come from your customs broker, are tied to a known shipment, and never use shortened or unfamiliar domains."
+        "a": "Yes. DHL Express does text and email real duty and tax notices, with a tracking number and a link to pay. That's why the scam works. Never pay from the message: type dhl.com, enter the tracking number from the seller's confirmation, and check the fee there or by calling DHL."
+      },
+      {
+        "q": "I already paid the DHL customs fee. What should I do?",
+        "a": "First check the tracking number on dhl.com, in case the fee was real. If it wasn't, call your bank or card issuer right away to dispute the charge and replace the card. Change any password you typed in, then forward the email to phishing-dpdhl@dhl.com and report it at reportfraud.ftc.gov."
       }
     ],
     "related": ["usps-delivery-text-scam", "fedex-delivery-scam-text", "ups-delivery-text-scam"]
   },
   {
     "slug": "amazon-account-suspended-scam",
-    "title": "'Your Amazon Account Has Been Suspended' Email Scam",
-    "meta_description": "Got an Amazon email saying your account is locked or suspended? It's a phishing trap. Here's how to spot it and what to do.",
+    "title": "Amazon Account Suspended Email: Scam or Real?",
+    "meta_description": "Most 'Amazon account suspended' emails are phishing. Don't tap the link. Here's how to check your real account status safely, and what to do if you clicked.",
     "h1": "Is the 'Amazon account suspended' email a scam?",
-    "short_answer": "Yes. Amazon does not lock or suspend customer accounts via email and ask you to re-verify by tapping a link. These emails are phishing — designed to capture your Amazon login, which gives scammers access to your saved cards, order history, and address book.",
+    "short_answer": "Almost always. Most 'account suspended' emails are phishing — designed to capture your Amazon login, which gives scammers access to your saved cards, order history, and address book. Don't use the link to find out. Open the Amazon app or type amazon.com yourself: a real problem will show up when you sign in.",
     "category": "E-commerce",
     "red_flags": [
       "Sender is not @amazon.com (check full address — display names are forged)",
@@ -826,7 +838,7 @@
         "type": "Email",
         "message": "Amazon Security: We've detected unusual activity. Your account has been temporarily suspended. Verify your information here to regain access: amazon-secure-verify.com",
         "verdict": "scam",
-        "reason": "Real Amazon security flags appear inside the Amazon app or website — never via an email link to a non-amazon.com domain. The verify page is a perfect replica designed to steal your password."
+        "reason": "The link goes to amazon-secure-verify.com, not amazon.com. Pages like this copy Amazon's sign-in screen to steal your password. A real account problem will show when you sign in at amazon.com yourself."
       }
     ],
     "what_to_do": [
@@ -840,7 +852,15 @@
     "faq": [
       {
         "q": "How does real Amazon notify of account issues?",
-        "a": "In-app and on-site notifications. They never link out to non-amazon.com domains for verification."
+        "a": "Amazon can email you, but it also keeps a copy of its emails in the Message Center, under 'Your Account' on amazon.com. If the email isn't there, Amazon says it didn't send it."
+      },
+      {
+        "q": "Is my Amazon account actually suspended?",
+        "a": "Open the Amazon app or type amazon.com and sign in. If you can sign in normally and there's no alert, the email was almost certainly fake. Never use the email's link to check."
+      },
+      {
+        "q": "I clicked the link and entered my details. What now?",
+        "a": "Change your Amazon password at amazon.com right away, turn on two-step verification, and check your saved cards and recent orders. If you entered card details, call your bank to block the card. Change the password anywhere else you use it, too."
       }
     ],
     "related": ["amazon-refund-scam", "apple-id-locked-scam", "paypal-payment-pending-scam"]
@@ -1206,8 +1226,8 @@
   },
   {
     "slug": "apple-iphone-virus-popup-scam",
-    "title": "iPhone Virus Popup Scam: 'Your iPhone Has Been Compromised'",
-    "meta_description": "Saw a scary pop-up on Safari saying your iPhone has a virus? Don't panic. Here's why iPhones don't get viruses and what to do.",
+    "title": "Is the 'Your iPhone Has Been Compromised' Virus Warning Real?",
+    "meta_description": "No - it's a fake popup, not a real Apple warning. Your iPhone is fine. Here's how to close it safely and what to do if you tapped anything.",
     "h1": "Is the iPhone virus warning pop-up a scam?",
     "short_answer": "Yes, always. iPhones effectively cannot get viruses through normal use, and Apple does not display warning pop-ups about viruses in Safari. Any pop-up claiming your iPhone is infected, locked, or compromised is a JavaScript trick on a malicious webpage — designed to scare you into installing a fake 'cleaner' app or calling a fake support number.",
     "category": "Tech support",
@@ -1835,10 +1855,10 @@
   },
   {
     "slug": "publishers-clearing-house-scam",
-    "title": "Publishers Clearing House Scam: 'You Won' Calls Explained",
-    "meta_description": "Got a call from 'Publishers Clearing House' saying you won millions? It's a scam. PCH never calls winners. Here's how to recognize it.",
+    "title": "Is Publishers Clearing House Calling You? It's a Scam",
+    "meta_description": "Publishers Clearing House never calls to say you won, and never asks winners to pay. How real PCH winners are notified, the red flags, and what to do next.",
     "h1": "Is the Publishers Clearing House call a scam?",
-    "short_answer": "Yes, always. Publishers Clearing House never notifies winners by phone, email, text, or letter. Real PCH winners are surprised in person by the 'Prize Patrol' at their home — the entire brand is built around that televised moment. Anyone calling claiming to be PCH is a scammer.",
+    "short_answer": "Yes. Publishers Clearing House says it never calls winners to announce a prize, and it never asks winners to pay. Its biggest prizes are awarded with no advance call or email, sometimes in person by the Prize Patrol. Anyone who calls to say you won, or asks for a fee to release a prize, is a scammer.",
     "category": "Lottery & prize",
     "red_flags": [
       "Caller claims you won a PCH prize",
@@ -1852,13 +1872,13 @@
         "type": "Phone call",
         "message": "Hello, this is Dave Sayer from the Publishers Clearing House Prize Patrol. You've won $5,000 a week for life! To process the prize, we'll need you to pay $2,800 in tax preprocessing fees via Apple gift cards. Don't tell anyone — we want to surprise you on TV.",
         "verdict": "scam",
-        "reason": "Dave Sayer is the real Prize Patrol leader (this gives credibility). But real PCH shows up in person, on TV, with cameras. Never by phone. Never with upfront fees. Never with gift cards."
+        "reason": "Dave Sayer's name is tied to the real Prize Patrol, and scammers borrow it to sound credible. But PCH doesn't call winners, never charges fees, and never asks for gift cards."
       }
     ],
     "what_to_do": [
       "Hang up. Block the number.",
       "Tell family members — especially older relatives.",
-      "Report at PCH's official fraud page: info.pch.com/consumer-protection.",
+      "See PCH's own scam-prevention page: scamreport.pch.com.",
       "Report to FTC at reportfraud.ftc.gov.",
       "If you already sent money: report to your bank, file police report, contact ic3.gov."
     ],
@@ -1866,7 +1886,15 @@
     "faq": [
       {
         "q": "How does real PCH notify winners?",
-        "a": "In person, in a vehicle, often filmed for TV. They never call ahead or ask for any money."
+        "a": "It depends on the prize. Smaller prizes may come by mail or delivery service, or by email for online giveaways. Major prizes may be awarded in person by the Prize Patrol, with no advance call or email. PCH never phones to say you won, and it never asks for money."
+      },
+      {
+        "q": "Do you have to pay fees or taxes to collect a PCH prize?",
+        "a": "No. PCH never charges winners to claim a prize. Anyone asking you to pay 'release fees,' 'taxes,' or 'insurance' first — especially by gift card, wire, or crypto — is a scammer. Be just as careful if you're sent a check and told to send part of it back."
+      },
+      {
+        "q": "Is Publishers Clearing House still a real company?",
+        "a": "Yes. PCH filed for bankruptcy in 2025 and was bought by ARB Interactive, which kept the sweepstakes running. The brand is real; the people calling to say you won are not. Type pch.com yourself to check anything."
       }
     ],
     "related": ["lottery-winner-scam", "inheritance-scam-email", "grandparent-scam"]
