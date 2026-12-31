@@ -62,11 +62,11 @@ def _load_creds():
     return creds
 
 
-def _query(token, start, end, dimension):
+def _query(token, start, end, *dimensions):
     body = json.dumps({
         "startDate": start,
         "endDate": end,
-        "dimensions": [dimension],
+        "dimensions": list(dimensions),
         "rowLimit": 1000,
     }).encode()
     url = API.format(site=urllib.request.quote(SITE, safe=""))
@@ -79,7 +79,7 @@ def _query(token, start, end, dimension):
             return json.load(r).get("rows", [])
     except urllib.error.HTTPError as e:
         detail = e.read().decode()[:300]
-        sys.exit(f"GSC query failed ({e.code}) for {dimension}: {detail}")
+        sys.exit(f"GSC query failed ({e.code}) for {dimensions}: {detail}")
 
 
 def _key(row):
@@ -205,7 +205,17 @@ def main():
     print(body)
 
     if os.getenv("SEO_NO_SEND"):
-        return  # data-only mode for the auto-fix agent; skip email delivery
+        # Data-only mode for the auto-fix agent: skip email delivery, and add the
+        # query behind each page over 28 days so it can match real searches.
+        since = end - datetime.timedelta(days=27)
+        rows = [r for r in _query(token, iso(since), iso(end), "page", "query")
+                if "//mydoublecheck.app/" in r["keys"][0]]
+        rows.sort(key=lambda r: r["impressions"], reverse=True)
+        print(f"QUERIES BY PAGE ({iso(since)} → {iso(end)}, main site only):")
+        for r in rows[:60]:
+            print(f"  {int(r['impressions'])} impr  {int(r['clicks'])} clk  "
+                  f"pos {r['position']:.1f}  {_short(r['keys'][0])}  \"{r['keys'][1]}\"")
+        return
 
     token_m = os.getenv("METRICS_TOKEN")
     if not token_m:
