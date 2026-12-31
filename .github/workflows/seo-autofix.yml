@@ -194,7 +194,7 @@ jobs:
           git add -A
           git diff --cached --stat
           if [ "$DRY_RUN" = "true" ]; then
-            git diff --cached -- _data index.html ':!_data/lastmod.json'
+            git diff --cached -- _data index.html ':(exclude)_data/lastmod.json'
             cat "$BODY"
             echo "::notice::Dry run: nothing pushed."; exit 0
           fi
